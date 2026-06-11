@@ -1,0 +1,10 @@
+unstructured[all-docs]
+unstructured-inference
+langchain_chroma
+langchain 
+langchain-community 
+langchain-openai
+python_dotenv
+pytesseract
+pdf2image
+python-magic-bin
