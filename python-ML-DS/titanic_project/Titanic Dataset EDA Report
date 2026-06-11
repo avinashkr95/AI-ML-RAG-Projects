@@ -1,0 +1,10 @@
+Titanic Dataset EDA Report
+
+1. Overview
+       - Data contains 891 rows and 12 columns.
+       - Missing values handled for 'Age' (Filled with median) and 'Embarked' (filled with mode)
+
+2. Key Insights
+       - Survial rates are higher for first-class passengers (62%) and lowest for third class passengers(24%)
+       - Majority of passemgers are aged between 20-40 years
+       -  A positive correaltion exists between fare and survial
